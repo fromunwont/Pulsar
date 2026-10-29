@@ -101,6 +101,12 @@ python3 scripts/infer.py "Sen kimsin?"
 - Private/doğrulanamayan repolardan hiçbir kod eğitime dahil edilmemiştir.
 - QLoRA: 4-bit NF4, r=16, alpha=32, 7 hedef modül, 3 epoch, ~44 dk (RTX 3050 Laptop, 4GB VRAM).
 
+## Ekip ve Katkıda Bulunanlar
+
+- [tuxdevv](https://github.com/tuxdevv)
+- [Patri0n](https://github.com/Patri0n)
+- [Neutron Yazılım Topluluğu](https://github.com/neutronyazilim)
+
 ## Lisans
 
 Apache License 2.0 — baz model [Qwen2.5-Coder-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct) de aynı lisansla dağıtıldığı için bu repo ve türetilmiş ağırlıklar da Apache 2.0 altındadır.
