@@ -1,6 +1,6 @@
 # Pulsar
 
-**A family of language models by Neutron Yazılım.**
+**A family of language models by Unwont.**
 
 Pulsar is a model research initiative focused on building efficient, accessible language models for coding, reasoning, and general-purpose intelligence.
 
@@ -25,7 +25,7 @@ We aim to bring capable AI beyond large-scale cloud infrastructure, making local
 
 ## Inference
 
-[Spark](https://github.com/neutronyazilim/spark) is our companion inference engine, designed to make local AI execution more efficient and accessible.
+[Spark](https://github.com/fromunwont/spark) is our companion inference engine, designed to make local AI execution more efficient and accessible.
 
 ## Availability
 
